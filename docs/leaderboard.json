@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-01T16:21:11Z",
-  "updated": "2026-11-30T21:54:45Z",
+  "checked": "2026-12-01T17:16:27Z",
+  "updated": "2026-12-01T17:16:27Z",
   "campaign": {
     "name": "Support the Bipartisan American Affordability and Jobs Act (BAAJA)",
     "goal": 150
@@ -138,6 +138,13 @@
       "bothChambers": true
     },
     {
+      "name": "Asilea Resources LLC",
+      "letters": 1,
+      "advocates": 1,
+      "campaigns": 1,
+      "bothChambers": false
+    },
+    {
       "name": "Mavel Americas, Inc.",
       "letters": 1,
       "advocates": 1,
@@ -168,6 +175,11 @@
   ],
   "activity": [
     {
+      "company": "Asilea Resources LLC",
+      "target": "the U.S. House",
+      "at": "2026-12-01T16:50:20Z"
+    },
+    {
       "company": "Nelson Energy",
       "target": "the U.S. House",
       "at": "2026-11-30T21:11:32Z"
@@ -191,11 +203,6 @@
       "company": "Hydro Governor SME",
       "target": "the U.S. House",
       "at": "2026-11-23T23:56:51Z"
-    },
-    {
-      "company": "The Bowersock Mills and Power Co",
-      "target": "the U.S. House",
-      "at": "2026-11-21T13:04:41Z"
     }
   ]
 }
